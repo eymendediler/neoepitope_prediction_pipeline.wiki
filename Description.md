@@ -21,10 +21,10 @@ pVACtools (pVACseq)
 MHCflurry (models/resources downloaded once)
 The script activates environments by name:
 
-`ENV_ALIGN=star_env      # STAR + samtools`
-`ENV_GATK=bio_env        # gatk4 + samtools`
-`ENV_VEP=neoepi          # ensembl-vep + bcftools/tabix`
-`ENV_PVAC=neoepi         # pvactools + mhcflurry``
+ENV_ALIGN=star_env      # STAR + samtools
+ENV_GATK=bio_env        # gatk4 + samtools
+ENV_VEP=neoepi          # ensembl-vep + bcftools/tabix
+ENV_PVAC=neoepi         # pvactools + mhcflurry
 
 Reference data (GRCh38)
 FASTA: Homo_sapiens.GRCh38.dna.toplevel.fa (+ .fai)
